@@ -161,8 +161,8 @@
                 "name": "Cisco ASA",
                 "config": "710d5b69-4685-4407-98f1-3de22c0220f3",
                 "params": {
-                  "src": "192.168.90.93",
-                  "dest": "32.13.75.38",
+                  "src": "192.0.2.10",
+                  "dest": "192.0.2.20",
                   "direction": "Out",
                   "interface": "inside",
                   "access_list": "testaccesslist"
@@ -351,8 +351,8 @@
                 "name": "Cisco ASA",
                 "config": "710d5b69-4685-4407-98f1-3de22c0220f3",
                 "params": {
-                  "src": "192.168.90.93",
-                  "dest": "32.13.75.38",
+                  "src": "192.0.2.10",
+                  "dest": "192.0.2.20",
                   "direction": "Out",
                   "interface": "inside",
                   "access_list": "testaccesslist"
@@ -543,7 +543,7 @@
                 "name": "Cisco ASA",
                 "config": "710d5b69-4685-4407-98f1-3de22c0220f3",
                 "params": {
-                  "ip": "1.2.1.22",
+                  "ip": "192.0.2.30",
                   "method": "Remove",
                   "group_name": "FSR_IP_Group"
                 },
