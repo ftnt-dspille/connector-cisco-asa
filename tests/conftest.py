@@ -1,3 +1,10 @@
+"""
+Copyright start
+MIT License
+Copyright (c) 2026 Fortinet Inc
+Copyright end
+"""
+
 """Offline fixtures for the Cisco ASA connector.
 
 Stubs the FortiSOAR SDK and paramiko, registers the hyphenated connector
